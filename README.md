@@ -1,16 +1,39 @@
-# React + Vite
+# Email Writer Assistant - React Frontend 🎨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern web dashboard for AI-powered email reply generation. Built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 📝 Interactive email composition interface
+- 🎭 Multiple tone selection (Professional, Friendly, Urgent, Formal, Casual)
+- ⚡ Real-time AI reply generation
+- 📋 One-click copy to clipboard
+- 📱 Fully responsive design
+- 🌓 Dark/Light mode support
+- 💾 Save favorite replies
+- 📊 Generation history
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 18.3
+- Tailwind CSS 3.4
+- Axios for API calls
+- React Hot Toast for notifications
+- Framer Motion for animations
+- Vite for build tooling
 
-## Expanding the ESLint configuration
+## 📦 Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+# Clone the repository
+git clone https://github.com/shriya-0802/email-writer-frontend.git
+cd email-writer-frontend
+
+# Install dependencies
+npm install
+
+# Create environment file
+cp .env.example .env.local
+
+# Start development server
+npm run dev
